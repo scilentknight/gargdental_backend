@@ -1,0 +1,46 @@
+# Laravel core
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/storage/app/public
+
+# Environment files (VERY IMPORTANT 🔥)
+.env
+.env.backup
+.env.production
+.env.local
+
+
+
+# Composer
+composer.lock
+
+# NPM
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build files
+/public/build
+/public/hot
+
+# Logs
+/storage/logs
+*.log
+
+# Cache
+/bootstrap/cache/*.php
+
+# IDE / OS files
+/.idea
+/.vscode
+.DS_Store
+Thumbs.db
+
+# Testing
+/phpunit.result.cache
+
+# Ignore .htaccess if you want
+.htaccess
+/public/.htaccess
